@@ -215,5 +215,26 @@
     "license": "Unsplash License",
     "artist": "Unsplash",
     "page": "https://images.unsplash.com/photo-1534528741775-53994a69daeb"
+  },
+  {
+    "file": "images/scroll/02-tilt-down-facade.jpg",
+    "title": "Downward facade",
+    "license": "Project photograph",
+    "artist": "Sabarmati Crest",
+    "page": ""
+  },
+  {
+    "file": "images/scroll/03-ground-courtyard.jpg",
+    "title": "Ground courtyard",
+    "license": "Project photograph",
+    "artist": "Sabarmati Crest",
+    "page": ""
+  },
+  {
+    "file": "images/scroll/04-roommate-lounge.jpg",
+    "title": "Roommates lounge",
+    "license": "Project photograph",
+    "artist": "Sabarmati Crest",
+    "page": ""
   }
 ]
